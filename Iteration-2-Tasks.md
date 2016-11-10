@@ -1,6 +1,9 @@
 Iteration 2 
 -Update Styling - bootstrap 
 
+- ability to add multiple health/diet labels 
+
+ -this includes changing how the searching is done to get the most relevant recipes 
 -Searching 
 
  -Simple 
