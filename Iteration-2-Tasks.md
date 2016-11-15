@@ -3,7 +3,7 @@ Iteration 2
 * Google materials - Hussain 
 * ability to add multiple health/diet labels -this includes changing how the searching is done to get the most relevant recipes - Mike, Khash 
 * Searching -Simple - Mike, Khash 
-* Comment/ Discussion Board on each recipe -Hussain
+* Comment/ Discussion Board on each recipe -Hussain, Jason 
 * Highest saved recipes -Afke 
 * Unsave a recipe -Afke 
 * Hover-over a recipe gives a display summary - Jason 
